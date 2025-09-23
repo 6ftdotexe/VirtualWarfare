@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "",
+  "Description": "Virtual Warfare FPS (UE5, Pure C++, Slate UI, commented)",
+  "Modules": [
+    {
+      "Name": "VirtualWarfare",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

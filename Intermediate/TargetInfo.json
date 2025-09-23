@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "VirtualWarfare",
+			"Path": "..\\Source\\VirtualWarfare\\VirtualWarfare.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "VirtualWarfareEditor",
+			"Path": "..\\Source\\VirtualWarfare\\VirtualWarfareEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

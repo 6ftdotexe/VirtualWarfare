@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"F:\\VirtualWarfare\\Source\\VirtualWarfare\\VirtualWarfare.Build.cs",
+		"F:\\VirtualWarfare\\Source\\VirtualWarfare\\VirtualWarfare.Target.cs",
+		"F:\\VirtualWarfare\\Source\\VirtualWarfare\\VirtualWarfareEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}
